@@ -35,6 +35,10 @@ Finite toy examples show that root-count distributions can indeed be shaped by e
 
 This is a research note on algebraic mechanism design, not a complete factoring algorithm or a cryptographic break.
 
+## Collaboration
+
+Agent-facing instructions are in `AGENTS.md`. The central machine-readable task map, benchmark pipeline, and cross-repository index are at [prime-factorization-experiment](https://github.com/Thpow/prime-factorization-experiment). Contributions should be exact, reproducible, and explicit about what is not proved.
+
 ## Keywords
 
 number theory, integer factorization, number field sieve, algebraic number theory, lattice methods, quadratic forms
